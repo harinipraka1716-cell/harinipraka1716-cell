@@ -10,10 +10,10 @@
 <br/>
 
 <div align="center">
-  <img src="https://komarev.com/ghpvc/?username=harini17688&label=Profile%20Views&color=70a5fd&style=flat-square" alt="Profile Views" />
-  <a href="https://linkedin.com/in/harini-p"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=flat-square&logo=linkedin&logoColor=white" alt="LinkedIn"/></a>
+  <img src="https://komarev.com/ghpvc/?username=harinipraka1716-cell&label=Profile%20Views&color=70a5fd&style=flat-square" alt="Profile Views" />
+  <a href="https://linkedin.com/in/harini-p-76845928b"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=flat-square&logo=linkedin&logoColor=white" alt="LinkedIn"/></a>
   <a href="mailto:harinipraka1716@gmail.com"><img src="https://img.shields.io/badge/Gmail-EA4335?style=flat-square&logo=gmail&logoColor=white" alt="Gmail"/></a>
-  <a href="https://github.com/harini17688"><img src="https://img.shields.io/badge/GitHub-181717?style=flat-square&logo=github&logoColor=white" alt="GitHub"/></a>
+  <a href="https://github.com/harinipraka1716-cell"><img src="https://img.shields.io/badge/GitHub-181717?style=flat-square&logo=github&logoColor=white" alt="GitHub"/></a>
 </div>
 
 ---
@@ -94,10 +94,10 @@ class HariniP:
 ## 📊 GitHub Stats
 
 <div align="center">
-  <a href="https://github.com/harini17688">
+  <a href="https://github.com/harinipraka1716-cell">
     <img height="180em" src="https://github-readme-stats.vercel.app/api?username=harini17688&show_icons=true&theme=tokyonight&hide_border=true&include_all_commits=true&count_private=true&bg_color=0d1117&title_color=70a5fd&icon_color=bf91f3&text_color=c9d1d9&border_radius=10"/>
   </a>
-  <a href="https://github.com/harini17688">
+  <a href="https://github.com/harinipraka1716-cell">
     <img height="180em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=harini17688&layout=compact&theme=tokyonight&hide_border=true&bg_color=0d1117&title_color=70a5fd&text_color=c9d1d9&langs_count=8&border_radius=10"/>
   </a>
 </div>
@@ -172,9 +172,9 @@ class HariniP:
 
 | Project | Stack | Highlights |
 |--------|-------|------------|
-| [💸 Intelligent Expense Tracker](https://github.com/harini17688/expense-tracker) | Python, Pandas, NumPy, Matplotlib | ML-powered platform classifying transactions into 5+ categories; improved advisory accuracy by **35%** over rule-based baseline; **published** in Analytical Science and Technology Journal, April 2025 |
-| [🩺 Multiple Disease Prediction System](https://github.com/harini17688/disease-prediction) | Python, Scikit-learn, Flask, Pandas, HTML/CSS | 3 ML models (LR, RF, SVM) achieving **92% accuracy** on 50,000-record UCI dataset; SMOTE oversampling + Flask REST API deployment |
-| [🔧 AI-Based Fault Detection & RCA System](https://github.com/harini17688/fault-detection) | Python, Scikit-learn, Pandas, Matplotlib | Isolation Forest + Z-score pipeline with **94% precision**; preprocessed 10,000+ sensor points; reduced noise by **28%**; mapped anomalies to 6 fault classes |
+| [💸 Intelligent Expense Tracker](https://github.com/harinipraka1716-cell/expense-tracker) | Python, Pandas, NumPy, Matplotlib | ML-powered platform classifying transactions into 5+ categories; improved advisory accuracy by **35%** over rule-based baseline; **published** in Analytical Science and Technology Journal, April 2025 |
+| [🩺 Multiple Disease Prediction System](https://github.com/harinipraka1716-cell/disease-prediction) | Python, Scikit-learn, Flask, Pandas, HTML/CSS | 3 ML models (LR, RF, SVM) achieving **92% accuracy** on 50,000-record UCI dataset; SMOTE oversampling + Flask REST API deployment |
+| [🔧 AI-Based Fault Detection & RCA System](https://github.com/harinipraka1716-cell/fault-detection) | Python, Scikit-learn, Pandas, Matplotlib | Isolation Forest + Z-score pipeline with **94% precision**; preprocessed 10,000+ sensor points; reduced noise by **28%**; mapped anomalies to 6 fault classes |
 
 </div>
 
